@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+anketa.csv
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.idea/
+idea/
